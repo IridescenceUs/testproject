@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <link rel="icon" href="<%= BASE_URL %>favicon.ico">
+    <title><%= htmlWebpackPlugin.options.isProd ? '' : 'dev - ' %>山西牧谷 - 农牧产业链综合服务平台</title>
+    <!-- Swiper Animate CSS -->
+    <link rel="stylesheet" href="./static/css/animate.min.css">
+    <!-- iconfont 字体图标库 -->
+    <link rel="stylesheet" href="https://at.alicdn.com/t/font_2109152_zl5a12vlmpg.css">
+     <!--引入高德地图 -->
+    <script type="text/javascript"
+        src="https://webapi.amap.com/maps?v=1.4.15&key=1421e018e82f89a57ad7c7f00975db6d"></script>
+    <% if (htmlWebpackPlugin.options.isProd) { %>
+      <!-- 通过 externals 加载外部 CDN 资源 -->
+      <!-- element-ui 的样式表文件 -->
+      <!-- <link rel="stylesheet" href="https://cdn.staticfile.org/element-ui/2.13.2/theme-chalk/index.css" /> -->
+      <link rel="stylesheet" href="./ele.css">
+      <!-- 项目相关的 js 文件 -->
+       <script src="./vu.js"></script>
+      <!-- <script src="https://cdn.staticfile.org/vue/2.6.11/vue.min.js"></script> -->
+      <script src="https://unpkg.com/vue-router@3.0.7/dist/vue-router.js"></script>
+      <!-- <script src="https://cdn.staticfile.org/vue-router/3.2.0/vue-router.min.js"></script> -->
+      <!-- <script src="https://cdn.staticfile.org/vuex/3.5.1/vuex.min.js"></script> -->
+      <script src="https://unpkg.com/vuex@3.6.2/dist/vuex.js"></script>
+      <!-- <script src="https://cdn.staticfile.org/Swiper/5.4.5/js/swiper.min.js"></script> -->
+       <script src="./sw.js"></script>
+       <script src="./echarts.js"></script>
+      <!-- <script src="https://cdn.staticfile.org/echarts/4.8.0/echarts.min.js"></script> -->
+      <!-- element-ui 的 js 文件 -->
+      <!-- <script src="https://cdn.staticfile.org/element-ui/2.13.2/index.js"></script> -->
+       <script src="./ele.js"></script>
+      <% } %>
+    </head>
+    <body>
+      <noscript>
+        <strong>We're sorry but <%= htmlWebpackPlugin.options.title %> doesn't work properly without JavaScript enabled. Please enable it to continue.</strong>
+      </noscript>
+      <div id="app"></div>
+      <!-- Swiper Animate JavaScript -->
+      <!-- <script src="<%= BASE_URL %>static/js/swiper.animate1.0.3.min.js"></script> -->
+      <!-- 测试 jQuery 动画 -->
+      <!-- <script src="https://cdn.staticfile.org/jquery/3.5.1/jquery.min.js"></script> -->
+    <!-- built files will be auto injected -->
+  </body>
+</html>
